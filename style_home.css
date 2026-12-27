@@ -1,0 +1,248 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F1E9;
+    color: #292720;
+    font-family: Georgia, sans-serif;
+}
+
+
+/* NAVIGATION BAR */
+header {
+    padding: 25px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #292720;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #92794D;
+}
+
+
+/* HOME SECTION */
+.home {
+    min-height: 80vh;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+
+/* INTRODUCTION */
+.home-content {
+    max-width: 550px;
+}
+
+.welcome {
+    color: #92794D;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #92794D;
+}
+
+.home-content h2 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.intro {
+    color: #655F54;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #292720;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 15px 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #92794D;
+}
+
+
+/* PROFILE IMAGE */
+.home-image img {
+    width: 350px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 180px 180px 10px 10px;
+    border: 6px solid #FFFFFF;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #655F54;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 8%;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    .home-image img {
+        width: 260px;
+        height: 320px;
+    }
+}
+
+/* =================================
+   HOME PAGE - MOBILE RESPONSIVE
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Prevent horizontal scrolling */
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        padding: 0;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* Profile Image */
+    .home-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .home-image img {
+        width: 75%;
+        max-width: 260px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Home Section */
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+        padding: 40px 6%;
+        min-height: auto;
+    }
+
+    .home-content {
+        width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.2;
+    }
+
+    .home-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Button */
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 20px 15px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,259 @@
+
+/* ==============================
+   PROJECTS PAGE
+================================= */
+
+.projects-page {
+    padding: 60px 8%;
+    background-color: #F5F1E9;
+    min-height: 100vh;
+}
+
+.projects-hero {
+    text-align: center;
+    max-width: 750px;
+    margin: 40px auto 90px;
+}
+
+.projects-hero h1 {
+    font-size: 48px;
+    color: #292720;
+    margin: 15px 0;
+}
+
+.projects-hero > p:last-child {
+    color: #68645C;
+    line-height: 1.8;
+}
+
+.projects-section {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.projects-section h2 {
+    font-size: 30px;
+    color: #292720;
+    margin: 12px 0 35px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.project-card {
+    background-color: #EEE8DC;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 24px;
+}
+
+.project-category {
+    color: #92794D;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.project-info h3 {
+    color: #292720;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.project-info > p:not(.project-category) {
+    color: #68645C;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.project-info span {
+    display: inline-block;
+    color: #92794D;
+    font-size: 13px;
+    border-top: 1px solid #D8D0C2;
+    padding-top: 12px;
+}
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F1E9;
+    color: #292720;
+    font-family: Georgia, sans-serif;
+}
+
+/* NAVIGATION BAR */
+header {
+    padding: 25px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #292720;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #92794D;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #655F54;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-hero h1 {
+        font-size: 36px;
+    }
+
+    .projects-page {
+        padding: 40px 6%;
+    }
+}
+
+/* =================================
+   HOME PAGE - MOBILE RESPONSIVE
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Prevent horizontal scrolling */
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+        padding: 0;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* Home Section */
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+        padding: 40px 6%;
+        min-height: auto;
+    }
+
+    .home-content {
+        width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.2;
+    }
+
+    .home-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Profile Image */
+    .home-image {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .home-image img {
+        width: 75%;
+        max-width: 260px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Button */
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 20px 15px;
+        font-size: 12px;
+    }
+}
