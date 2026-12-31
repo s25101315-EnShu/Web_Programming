@@ -246,3 +246,24 @@ footer {
         font-size: 12px;
     }
 }
+
+/* HOME PAGE - SUBTLE ICON DETAILS
+   The portfolio logo and footer are intentionally unchanged. */
+
+.welcome i {
+    margin: 0 5px;
+    color: #92794D;
+}
+
+.btn i:first-child {
+    margin-right: 8px;
+}
+
+.btn i:last-child {
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+
+.btn:hover i:last-child {
+    transform: translateX(4px);
+}
