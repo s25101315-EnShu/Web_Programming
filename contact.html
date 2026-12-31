@@ -7,6 +7,7 @@
     <title>Contact | Personal Portfolio</title>
     
     <link rel="stylesheet" href="style_contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
@@ -14,13 +15,16 @@
     <!-- NAVIGATION BAR -->
     <header>
         <nav class="navbar">
+
             <h2 class="logo">MY PORTFOLIO</h2>
+
             <ul class="nav-links">
                 <li><a href="./index.html">Home</a></li>
                 <li><a href="./about.html">About</a></li>
                 <li><a href="./project.html">Projects</a></li>
                 <li><a href="./contact.html" class="active">Contact</a></li>
             </ul>
+
         </nav>
     </header>
 
@@ -44,38 +48,65 @@
             <div class="contact-info">
                 <p class="section-label">CONTACT INFORMATION</p>
                 <h2>I'd Love to Hear From You.</h2>
+
                 <p>
                     You can contact me through my email or connect
-                    with me on social media, just click on the names below.
+                    with me on social media. Just click an email to copy it
+                    or a social link to visit the profile.
                 </p>
 
+                <!-- EMAIL -->
                 <div class="contact-detail">
-                    <h3>Email</h3>
-                    <a href="mailto:mamacelviegrace1@gmail.com" >
-                        mamacelviegrace1@gmail.com
-                    </a>
-                    <a href="mailto:S25101315@edu.stu.tw">
-                        S25101315@edu.stu.tw
-                    </a>
+                    <h3><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email Address</h3>
+
+                    <button class="contact-link copy-email" type="button"
+                            data-email="mamacelviegrace1@gmail.com">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        <span>mamacelviegrace1@gmail.com</span>
+                        <i class="fa-regular fa-copy copy-icon" aria-hidden="true"></i>
+                    </button>
+
+                    <button class="contact-link copy-email" type="button"
+                            data-email="S25101315@edu.stu.tw">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <span>S25101315@edu.stu.tw</span>
+                        <i class="fa-regular fa-copy copy-icon" aria-hidden="true"></i>
+                    </button>
+
+                    <p id="copy-status" class="copy-status" aria-live="polite"></p>
                 </div>
 
+                <!-- SOCIAL MEDIA -->
                 <div class="contact-detail">
-                    <h3>Social Media</h3>
-                    <a href="https://www.facebook.com/elvie.mamac.56"
-                       target="_blank">Facebook_Elvie Mamac</a>
+                    <h3><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Social Media</h3>
 
-                    <a href="https://www.instagram.com/elvie_grace00/"
-                       target="_blank">Instagram_Elvie Grace</a>
-                    
-                    <a href="https://line.me/ti/p/K4TALw22ED"
-                       target="_blank">Line_李恩舒_Elvie</a>
+                    <a class="contact-link" href="https://www.facebook.com/elvie.mamac.56"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <span>Facebook — Elvie Mamac</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
+                    </a>
+
+                    <a class="contact-link" href="https://www.instagram.com/elvie_grace00/"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <span>Instagram — Elvie Grace</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
+                    </a>
+
+                    <a class="contact-link" href="https://line.me/ti/p/K4TALw22ED"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-line" aria-hidden="true"></i>
+                        <span>LINE — 李恩舒 (Elvie)</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square external-icon" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
 
 
 <!-- Contact Form -->
 <div class="contact-form-section">
-    <h2>Send Me a Message</h2>
+    <h2><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Send Me a Message</h2>
     <form action="https://formsubmit.co/mamacelviegrace1@gmail.com"
           method="POST">
 
@@ -91,31 +122,51 @@
         <input type="text" name="_honey"
                style="display:none">
 
-        <label for="name">Your Name</label>
+        <label for="name"><i class="fa-regular fa-user" aria-hidden="true"></i> Your Name</label>
         <input type="text" id="name" name="name"
                placeholder="Enter your name" required>
 
-        <label for="email">Your Email</label>
+        <label for="email"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Your Email</label>
         <input type="email" id="email" name="email"
                placeholder="Enter your email" required>
 
-        <label for="message">Your Message</label>
+        <label for="message"><i class="fa-regular fa-message" aria-hidden="true"></i> Your Message</label>
         <textarea id="message" name="message"
                   rows="5"
                   placeholder="Write your message here..."
                   required></textarea>
 
-        <button type="submit">Send Message</button>
+        <button type="submit"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Send Message</button>
 
     </form>
 </div>
-</section>
-</main>
+
+
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer>
         <p>© 2026 My Personal Portfolio. All Rights Reserved.</p>
     </footer>
+
+
+    <!-- Copy email addresses when clicked -->
+    <script>
+        document.querySelectorAll(".copy-email").forEach((button) => {
+            button.addEventListener("click", async () => {
+                const email = button.dataset.email;
+                const status = document.getElementById("copy-status");
+
+                try {
+                    await navigator.clipboard.writeText(email);
+                    status.textContent = "Email address copied!";
+                } catch (error) {
+                    status.textContent = "Copy unavailable. Please select and copy the email manually.";
+                }
+            });
+        });
+    </script>
 
 </body>
 </html>
