@@ -1,4 +1,3 @@
-
 /* =================================
    ABOUT PAGE
 ================================= */
@@ -374,4 +373,42 @@ footer {
     padding: 20px;
     color: #655F54;
     font-size: 12px;
+}
+
+/* =================================
+   ABOUT PAGE - ICON STYLING
+================================= */
+
+.logo .fa-star {
+    color: #92794D;
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.section-label i {
+    margin-right: 7px;
+}
+
+.heading-icon {
+    color: #92794D;
+    font-size: 0.78em;
+    margin-right: 7px;
+}
+
+.skill-icon,
+.process-icon {
+    color: #92794D;
+    margin-right: 7px;
+    font-size: 0.9em;
+}
+
+.footer-heart {
+    color: #92794D;
+    margin-left: 4px;
+}
+
+@media (max-width: 600px) {
+    .heading-icon {
+        font-size: 0.72em;
+    }
 }
