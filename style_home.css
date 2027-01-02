@@ -135,7 +135,9 @@ footer {
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
-
+    header {
+        position: sticky;
+    }
     .navbar {
         flex-direction: column;
         gap: 20px;
@@ -177,6 +179,13 @@ footer {
     }
 
     /* Navigation */
+    header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 25px 8%;
+    background-color: #F5F1E9;
+    }
     .navbar {
         flex-direction: column;
         align-items: center;
