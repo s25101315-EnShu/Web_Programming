@@ -227,7 +227,10 @@ header {
 /* ABOUT PAGE RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
-
+   header {
+      position: sticky;
+   }
+   
     .about-page {
         padding: 30px 8%;
     }
