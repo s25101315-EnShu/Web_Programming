@@ -22,6 +22,14 @@ header {
     background-color: #F5F1E9;
 }
 
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #F5F1E9;
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -135,9 +143,14 @@ footer {
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
-    header {
-        position: sticky;
+    nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #F5F1E9;
     }
+
     .navbar {
         flex-direction: column;
         gap: 20px;
@@ -179,11 +192,11 @@ footer {
     }
 
     /* Navigation */
-    header {
+    nav {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 25px 8%;
+    width: 100%;
     background-color: #F5F1E9;
     }
     
